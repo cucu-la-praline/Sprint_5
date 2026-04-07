@@ -1,0 +1,35 @@
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Отчеты и логи
+reports/
+screenshots/
+logs/
+*.log
+allure-results/
+allure-report/
+
+# Временные файлы
+*.tmp
+*.temp
+*.bak
+*.cache
